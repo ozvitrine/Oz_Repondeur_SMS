@@ -1,14 +1,24 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Mode d'emploi — Oz Répondeur SMS</title><meta name="description" content="Oz Répondeur SMS : répond à vos proches aux SMS qui reviennent souvent, avec les réponses que vous avez validées.">
-<link rel="icon" href="icone.svg"><link rel="stylesheet" href="style.css"></head><body>
+<link rel="alternate" hreflang="fr" href="https://ozvitrine.github.io/Oz_Repondeur_SMS/mode-emploi.html"><link rel="alternate" hreflang="en" href="https://ozvitrine.github.io/Oz_Repondeur_SMS/en/mode-emploi.html">
+<link rel="icon" href="icone.svg"><link rel="stylesheet" href="style.css">
+<script>/* Français par défaut ; anglais si le navigateur est en anglais ; le bouton FR / EN est retenu. */
+(function(){var ici="fr",choix=null;
+if(/bot|crawl|spider|slurp/i.test(navigator.userAgent))return;
+try{choix=localStorage.getItem("oz_langue")}catch(e){}
+var nav=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase();
+var veut=choix||(nav.indexOf("en")===0?"en":"fr");
+if(veut!==ici)location.replace(ici==="fr"?"en/mode-emploi.html":"mode-emploi.html");})();
+function ozLangue(l){try{localStorage.setItem("oz_langue",l)}catch(e){}}</script></head><body>
 <header><img src="icone.svg" alt="Icône Oz Répondeur SMS"><h1>Oz Répondeur SMS</h1><p>Les réponses aux questions qui reviennent, validées par vous</p></header>
-<nav><a href="index.html">Présentation</a><a href="pro.html">Version Pro</a><a href="telechargement.html">Téléchargement</a><a href="mode-emploi.html" class="actif">Mode d'emploi</a><a href="evolution.html">Évolution</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions d'utilisation</a></nav><main>
+<nav><a href="index.html">Présentation</a><a href="pro.html">Version Pro</a><a href="telechargement.html">Téléchargement</a><a href="mode-emploi.html" class="actif">Mode d'emploi</a><a href="evolution.html">Évolution</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions d'utilisation</a><span class="langue"><a href="mode-emploi.html" onclick="ozLangue('fr')" hreflang="fr" lang="fr" class="actif">FR</a><a href="en/mode-emploi.html" onclick="ozLangue('en')" hreflang="en" lang="en">EN</a></span></nav><main>
 <section><h2>1. Démarrer</h2><ol>
 <li>Ouvrez l'application et touchez l'interrupteur de l'onglet <b>Accueil</b>.</li>
 <li>Accordez l'<b>accès aux notifications</b> (l'application explique pourquoi), puis l'affichage des notifications.</li>
 <li>Version gratuite : regardez la courte publicité jusqu'au bout ; le répondeur reste actif jusqu'à ce que vous l'arrêtiez.</li>
-<li>Pour arrêter : même interrupteur, ou la tuile « Répondeur SMS » des réglages rapides. L'arrêt est immédiat.</li></ol></section>
+<li>Pour arrêter : même interrupteur, ou la tuile « Répondeur SMS » des réglages rapides. L'arrêt est immédiat.</li>
+<li>Langue : <b>Réglages</b> &gt; <b>Langue</b> &gt; Auto (langue du téléphone), FR ou EN.</li></ol></section>
 <section><h2>2. Mode Famille</h2><ol>
 <li>Onglet <b>Famille</b> &gt; <b>Personnes suivies</b> &gt; <b>Ajouter</b> : choisissez la personne (nom exact du contact).</li>
 <li>Quand elle envoie un message nouveau, rien n'est envoyé : une notification vous propose une réponse.</li></ol>
@@ -18,7 +28,7 @@
 <tr><td><b>Écrire</b></td><td>Tapez une autre réponse directement dans la notification.</td></tr></table>
 <p>Quand le même message revient (majuscules, accents et ponctuation ne comptent pas), la réponse validée part seule.</p>
 <ul><li><b>Délai avant réponse :</b> si vous répondez ou ouvrez la conversation entre-temps, rien n'est envoyé.</li>
-<li><b>Mots d'alerte :</b> modifiables ; un message qui en contient un ne reçoit jamais de réponse automatique et déclenche une alerte sonore.</li></ul></section>
+<li><b>Mots d'alerte :</b> modifiables (mots français et anglais par défaut) ; un message qui en contient un ne reçoit jamais de réponse automatique et déclenche une alerte sonore.</li></ul></section>
 <section><h2>3. Mode Pro (formule Pro)</h2><ol>
 <li>Onglet <b>Pro</b> : cochez le modèle de message à envoyer (ou créez-en un).</li>
 <li>Choisissez <b>À qui répondre</b> : Tous, Mes contacts ou Ma liste ; ajoutez d'éventuelles exceptions.</li>

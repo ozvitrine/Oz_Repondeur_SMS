@@ -1,10 +1,19 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Présentation — Oz Répondeur SMS</title><meta name="description" content="Oz Répondeur SMS : répond à vos proches aux SMS qui reviennent souvent, avec les réponses que vous avez validées.">
-<link rel="icon" href="icone.svg"><link rel="stylesheet" href="style.css"></head><body>
+<link rel="alternate" hreflang="fr" href="https://ozvitrine.github.io/Oz_Repondeur_SMS/index.html"><link rel="alternate" hreflang="en" href="https://ozvitrine.github.io/Oz_Repondeur_SMS/en/index.html">
+<link rel="icon" href="icone.svg"><link rel="stylesheet" href="style.css">
+<script>/* Français par défaut ; anglais si le navigateur est en anglais ; le bouton FR / EN est retenu. */
+(function(){var ici="fr",choix=null;
+if(/bot|crawl|spider|slurp/i.test(navigator.userAgent))return;
+try{choix=localStorage.getItem("oz_langue")}catch(e){}
+var nav=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase();
+var veut=choix||(nav.indexOf("en")===0?"en":"fr");
+if(veut!==ici)location.replace(ici==="fr"?"en/index.html":"index.html");})();
+function ozLangue(l){try{localStorage.setItem("oz_langue",l)}catch(e){}}</script></head><body>
 <header><img src="icone.svg" alt="Icône Oz Répondeur SMS"><h1>Oz Répondeur SMS</h1><p>Les réponses aux questions qui reviennent, validées par vous</p></header>
-<nav><a href="index.html" class="actif">Présentation</a><a href="pro.html">Version Pro</a><a href="telechargement.html">Téléchargement</a><a href="mode-emploi.html">Mode d'emploi</a><a href="evolution.html">Évolution</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions d'utilisation</a></nav><main>
-<section><span class="badge">En projet</span>
+<nav><a href="index.html" class="actif">Présentation</a><a href="pro.html">Version Pro</a><a href="telechargement.html">Téléchargement</a><a href="mode-emploi.html">Mode d'emploi</a><a href="evolution.html">Évolution</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html">Conditions d'utilisation</a><span class="langue"><a href="index.html" onclick="ozLangue('fr')" hreflang="fr" lang="fr" class="actif">FR</a><a href="en/index.html" onclick="ozLangue('en')" hreflang="en" lang="en">EN</a></span></nav><main>
+<section><span class="badge">En développement</span>
 <h2>Un répondeur SMS pour la famille et pour le travail</h2>
 <p><b>Oz Répondeur SMS</b> répond par SMS à votre place, mais seulement comme vous l'avez décidé.</p></section>
 <section><h2>Mode Famille : quand un proche vous écrit souvent</h2>
@@ -25,7 +34,8 @@
 <li>Protection anti-boucle : jamais de réponse à vos propres messages, 10 réponses automatiques maximum par personne et par heure.</li>
 <li>Journal de toutes les réponses et résumé du jour.</li>
 <li>Raccourci dans les réglages rapides, code de verrouillage, sauvegarde pour changer de téléphone.</li>
-<li>Tout reste sur votre téléphone : rien n'est envoyé vers un serveur.</li></ul></section>
+<li>Tout reste sur votre téléphone : rien n'est envoyé vers un serveur.</li>
+<li>En français et en anglais (bouton FR / EN dans Réglages).</li></ul></section>
 <section><h2>Formules</h2><table>
 <tr><th>Gratuit</th><td>Mode Famille pour 1 personne. Une courte pub pour démarrer le répondeur, une après l'arrêt (l'arrêt est toujours immédiat).</td></tr>
 <tr><th>Premium</th><td>Sans publicité, mode Famille pour 5 personnes.</td></tr>

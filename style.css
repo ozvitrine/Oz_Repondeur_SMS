@@ -12,3 +12,6 @@ footer{text-align:center;padding:26px 16px;color:#5b6478;font-size:.9rem}
 .boutons{display:flex;flex-wrap:wrap;justify-content:center;gap:10px;margin-bottom:12px}
 .btn{display:inline-flex;align-items:center;gap:8px;text-decoration:none;padding:10px 18px;border-radius:24px;font-weight:600;color:#fff}
 .yt{background:#e62117}.off{background:#9aa8bf;pointer-events:none}.etapes li{margin-bottom:6px}code{background:#eef4ff;padding:2px 6px;border-radius:6px;word-break:break-all}.toutes{background:#1E6FD9}
+nav .langue{display:inline-flex;gap:2px;margin-left:6px;border:1px solid rgba(255,255,255,.5);border-radius:20px;padding:2px}
+nav .langue a{font-size:.8rem;font-weight:700;padding:4px 10px}
+nav .langue a.actif{background:#fff;color:#0f3f86}

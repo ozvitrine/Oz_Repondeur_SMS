@@ -1,9 +1,18 @@
 <!DOCTYPE html>
 <html lang="fr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>Conditions d'utilisation — Oz Répondeur SMS</title><meta name="description" content="Oz Répondeur SMS : répond à vos proches aux SMS qui reviennent souvent, avec les réponses que vous avez validées.">
-<link rel="icon" href="icone.svg"><link rel="stylesheet" href="style.css"></head><body>
+<link rel="alternate" hreflang="fr" href="https://ozvitrine.github.io/Oz_Repondeur_SMS/conditions.html"><link rel="alternate" hreflang="en" href="https://ozvitrine.github.io/Oz_Repondeur_SMS/en/conditions.html">
+<link rel="icon" href="icone.svg"><link rel="stylesheet" href="style.css">
+<script>/* Français par défaut ; anglais si le navigateur est en anglais ; le bouton FR / EN est retenu. */
+(function(){var ici="fr",choix=null;
+if(/bot|crawl|spider|slurp/i.test(navigator.userAgent))return;
+try{choix=localStorage.getItem("oz_langue")}catch(e){}
+var nav=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase();
+var veut=choix||(nav.indexOf("en")===0?"en":"fr");
+if(veut!==ici)location.replace(ici==="fr"?"en/conditions.html":"conditions.html");})();
+function ozLangue(l){try{localStorage.setItem("oz_langue",l)}catch(e){}}</script></head><body>
 <header><img src="icone.svg" alt="Icône Oz Répondeur SMS"><h1>Oz Répondeur SMS</h1><p>Les réponses aux questions qui reviennent, validées par vous</p></header>
-<nav><a href="index.html">Présentation</a><a href="pro.html">Version Pro</a><a href="telechargement.html">Téléchargement</a><a href="mode-emploi.html">Mode d'emploi</a><a href="evolution.html">Évolution</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html" class="actif">Conditions d'utilisation</a></nav><main>
+<nav><a href="index.html">Présentation</a><a href="pro.html">Version Pro</a><a href="telechargement.html">Téléchargement</a><a href="mode-emploi.html">Mode d'emploi</a><a href="evolution.html">Évolution</a><a href="confidentialite.html">Confidentialité</a><a href="conditions.html" class="actif">Conditions d'utilisation</a><span class="langue"><a href="conditions.html" onclick="ozLangue('fr')" hreflang="fr" lang="fr" class="actif">FR</a><a href="en/conditions.html" onclick="ozLangue('en')" hreflang="en" lang="en">EN</a></span></nav><main>
 <section><h2>Conditions d'utilisation</h2><p>Dernière mise à jour : 20 décembre 2026.</p>
 <h3>Objet</h3><p>Oz Répondeur SMS envoie par SMS, depuis votre téléphone, les réponses que vous avez validées (mode Famille) ou votre message d'absence (mode Pro), selon vos réglages.</p>
 <h3>Responsabilité de l'utilisateur</h3><ul>
