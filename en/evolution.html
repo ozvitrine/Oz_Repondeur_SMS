@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Changelog — Oz Répondeur SMS</title><meta name="description" content="Oz Répondeur SMS: replies to your loved ones' recurring texts with the answers you approved, and sends your away message at work.">
+<link rel="alternate" hreflang="fr" href="https://ozvitrine.github.io/Oz_Repondeur_SMS/evolution.html"><link rel="alternate" hreflang="en" href="https://ozvitrine.github.io/Oz_Repondeur_SMS/en/evolution.html">
+<link rel="icon" href="../icone.svg"><link rel="stylesheet" href="../style.css">
+<script>/* Français par défaut ; anglais si le navigateur est en anglais ; le bouton FR / EN est retenu. */
+(function(){var ici="en",choix=null;
+if(/bot|crawl|spider|slurp/i.test(navigator.userAgent))return;
+try{choix=localStorage.getItem("oz_langue")}catch(e){}
+var nav=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase();
+var veut=choix||(nav.indexOf("en")===0?"en":"fr");
+if(veut!==ici)location.replace(ici==="fr"?"evolution.html":"../evolution.html");})();
+function ozLangue(l){try{localStorage.setItem("oz_langue",l)}catch(e){}}</script></head><body>
+<header><img src="../icone.svg" alt="Oz Répondeur SMS icon"><h1>Oz Répondeur SMS</h1><p>Answers to the questions that keep coming back, approved by you</p></header>
+<nav><a href="index.html">Overview</a><a href="pro.html">Pro version</a><a href="telechargement.html">Download</a><a href="mode-emploi.html">User guide</a><a href="evolution.html" class="actif">Changelog</a><a href="confidentialite.html">Privacy</a><a href="conditions.html">Terms of use</a><span class="langue"><a href="../evolution.html" onclick="ozLangue('fr')" hreflang="fr" lang="fr">FR</a><a href="evolution.html" onclick="ozLangue('en')" hreflang="en" lang="en" class="actif">EN</a></span></nav><main>
+<section><h2>Version history</h2><table>
+<tr><th>Version</th><th>Date</th><th>What's new</th></tr>
+<tr><td>Next</td><td>Coming soon</td><td>App in English (FR / EN button in Settings, translated notifications, English alert words added); English website.</td></tr>
+<tr><td>1.0.0</td><td>December 2026 (internal test)</td><td>First version: Family mode (approved replies, suggestions, alert words, delay), Pro mode (away message, templates, who gets a reply, dates and times, missed calls, exceptions), anti-loop, log and daily summary, quick settings tile, lock, backup. Google Play version and direct version.</td></tr>
+</table></section>
+</main><footer><div class="boutons">
+<a class="btn yt" href="https://www.youtube.com/@OzVitrine" target="_blank" rel="noopener"><svg width="20" height="14" viewBox="0 0 20 14"><rect width="20" height="14" rx="4" fill="#fff"/><path d="M8 3.5v7l6-3.5z" fill="#e62117"/></svg> Oz Vitrine YouTube channel</a>
+<a class="btn toutes" href="https://ozvitrine.github.io/">All Oz-Vitrine apps</a></div>
+<p>© 2026 Oz-Vitrine — Contact : <a href="mailto:ozvitrine+repondeursms@gmail.com">ozvitrine+repondeursms@gmail.com</a></p></footer></body></html>

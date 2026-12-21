@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>User guide — Oz Répondeur SMS</title><meta name="description" content="Oz Répondeur SMS: replies to your loved ones' recurring texts with the answers you approved, and sends your away message at work.">
+<link rel="alternate" hreflang="fr" href="https://ozvitrine.github.io/Oz_Repondeur_SMS/mode-emploi.html"><link rel="alternate" hreflang="en" href="https://ozvitrine.github.io/Oz_Repondeur_SMS/en/mode-emploi.html">
+<link rel="icon" href="../icone.svg"><link rel="stylesheet" href="../style.css">
+<script>/* Français par défaut ; anglais si le navigateur est en anglais ; le bouton FR / EN est retenu. */
+(function(){var ici="en",choix=null;
+if(/bot|crawl|spider|slurp/i.test(navigator.userAgent))return;
+try{choix=localStorage.getItem("oz_langue")}catch(e){}
+var nav=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase();
+var veut=choix||(nav.indexOf("en")===0?"en":"fr");
+if(veut!==ici)location.replace(ici==="fr"?"mode-emploi.html":"../mode-emploi.html");})();
+function ozLangue(l){try{localStorage.setItem("oz_langue",l)}catch(e){}}</script></head><body>
+<header><img src="../icone.svg" alt="Oz Répondeur SMS icon"><h1>Oz Répondeur SMS</h1><p>Answers to the questions that keep coming back, approved by you</p></header>
+<nav><a href="index.html">Overview</a><a href="pro.html">Pro version</a><a href="telechargement.html">Download</a><a href="mode-emploi.html" class="actif">User guide</a><a href="evolution.html">Changelog</a><a href="confidentialite.html">Privacy</a><a href="conditions.html">Terms of use</a><span class="langue"><a href="../mode-emploi.html" onclick="ozLangue('fr')" hreflang="fr" lang="fr">FR</a><a href="mode-emploi.html" onclick="ozLangue('en')" hreflang="en" lang="en" class="actif">EN</a></span></nav><main>
+<section><h2>1. Getting started</h2><ol>
+<li>Open the app and tap the switch on the <b>Home</b> tab.</li>
+<li>Grant <b>notification access</b> (the app explains why), then allow notifications.</li>
+<li>Free version: watch the short ad to the end; the auto-reply stays on until you stop it.</li>
+<li>To stop: same switch, or the "SMS auto-reply" tile in quick settings. Stopping is immediate.</li>
+<li>Language: <b>Settings</b> &gt; <b>Language</b> &gt; Auto (phone language), FR or EN.</li></ol></section>
+<section><h2>2. Family mode</h2><ol>
+<li><b>Family</b> tab &gt; <b>People you follow</b> &gt; <b>Add</b>: choose the person (exact contact name).</li>
+<li>When they send a new message, nothing is sent: a notification suggests a reply.</li></ol>
+<table><tr><th>Button</th><th>Effect</th></tr>
+<tr><td><b>Send</b></td><td>Sends the suggestion as is and remembers it.</td></tr>
+<tr><td><b>Edit</b></td><td>Opens the app with the suggestion already written; correct it, then <b>Approve and send</b>.</td></tr>
+<tr><td><b>Write</b></td><td>Type another reply directly in the notification.</td></tr></table>
+<p>When the same message comes back (capitals, accents and punctuation don't matter), the approved reply goes out on its own.</p>
+<ul><li><b>Delay before replying:</b> if you reply or open the conversation in the meantime, nothing is sent.</li>
+<li><b>Alert words:</b> editable (French and English words by default); a message containing one never gets an automatic reply and triggers a sound alarm.</li></ul></section>
+<section><h2>3. Pro mode (Pro plan)</h2><ol>
+<li><b>Pro</b> tab: select the message template to send (or create one).</li>
+<li>Choose <b>Who gets a reply</b>: Everyone, My contacts or My list; add any exceptions.</li>
+<li>Set the <b>away period</b> (dates) and, if needed, the times and days.</li>
+<li><b>Home</b> tab: choose <b>Pro</b> mode and switch the auto-reply on before you leave.</li></ol>
+<p><b>Missed calls:</b> Google Play version, a "Send text" notification opens your messaging app with the message ready; tap Send.
+Direct version, the text is sent automatically (allow sending texts in Settings).</p>
+<p><b>Direct version, Android 13 and later:</b> Settings &gt; Apps &gt; Oz Répondeur SMS &gt; ⋮ &gt; "Allow restricted settings", then turn on notification access.</p></section>
+<section><h2>4. Log, backup, lock</h2><ul>
+<li><b>Log:</b> every reply, suggestion, alert and missed call; daily summary, and every evening at 8 pm if you turn it on.</li>
+<li><b>Settings &gt; Backup:</b> save your people, replies, templates and settings to a file; restore it on a new phone.</li>
+<li><b>Settings &gt; Lock:</b> a 4 to 8 digit code is asked when the app opens.</li>
+<li><b>Dual SIM</b> (direct version): choose the line used to send.</li></ul></section>
+<section><h2>Anti-loop protection</h2><p>Never a reply to your own messages; at most 10 automatic replies per person per hour, then a pause and a notification.
+Each reply is a text sent from your line, at your plan's rate.</p></section>
+</main><footer><div class="boutons">
+<a class="btn yt" href="https://www.youtube.com/@OzVitrine" target="_blank" rel="noopener"><svg width="20" height="14" viewBox="0 0 20 14"><rect width="20" height="14" rx="4" fill="#fff"/><path d="M8 3.5v7l6-3.5z" fill="#e62117"/></svg> Oz Vitrine YouTube channel</a>
+<a class="btn toutes" href="https://ozvitrine.github.io/">All Oz-Vitrine apps</a></div>
+<p>© 2026 Oz-Vitrine — Contact : <a href="mailto:ozvitrine+repondeursms@gmail.com">ozvitrine+repondeursms@gmail.com</a></p></footer></body></html>

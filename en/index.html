@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Overview — Oz Répondeur SMS</title><meta name="description" content="Oz Répondeur SMS: replies to your loved ones' recurring texts with the answers you approved, and sends your away message at work.">
+<link rel="alternate" hreflang="fr" href="https://ozvitrine.github.io/Oz_Repondeur_SMS/index.html"><link rel="alternate" hreflang="en" href="https://ozvitrine.github.io/Oz_Repondeur_SMS/en/index.html">
+<link rel="icon" href="../icone.svg"><link rel="stylesheet" href="../style.css">
+<script>/* Français par défaut ; anglais si le navigateur est en anglais ; le bouton FR / EN est retenu. */
+(function(){var ici="en",choix=null;
+if(/bot|crawl|spider|slurp/i.test(navigator.userAgent))return;
+try{choix=localStorage.getItem("oz_langue")}catch(e){}
+var nav=((navigator.languages&&navigator.languages[0])||navigator.language||"").toLowerCase();
+var veut=choix||(nav.indexOf("en")===0?"en":"fr");
+if(veut!==ici)location.replace(ici==="fr"?"index.html":"../index.html");})();
+function ozLangue(l){try{localStorage.setItem("oz_langue",l)}catch(e){}}</script></head><body>
+<header><img src="../icone.svg" alt="Oz Répondeur SMS icon"><h1>Oz Répondeur SMS</h1><p>Answers to the questions that keep coming back, approved by you</p></header>
+<nav><a href="index.html" class="actif">Overview</a><a href="pro.html">Pro version</a><a href="telechargement.html">Download</a><a href="mode-emploi.html">User guide</a><a href="evolution.html">Changelog</a><a href="confidentialite.html">Privacy</a><a href="conditions.html">Terms of use</a><span class="langue"><a href="../index.html" onclick="ozLangue('fr')" hreflang="fr" lang="fr">FR</a><a href="index.html" onclick="ozLangue('en')" hreflang="en" lang="en" class="actif">EN</a></span></nav><main>
+<section><span class="badge">In development</span>
+<h2>An SMS auto-reply for family and for work</h2>
+<p><b>Oz Répondeur SMS</b> answers text messages for you, but only the way you decided.</p></section>
+<section><h2>Family mode: when a loved one texts you often</h2>
+<p>For people looking after an elderly relative who forgets the messages they already sent, or who asks a lot:
+"When are we seeing each other?", "When are you coming to see me?"…</p>
+<div class="grille">
+<div class="carte"><b>You approve</b>For a new message, a notification suggests the reply you already gave to a similar message. You send it, edit it or write another one.</div>
+<div class="carte"><b>It goes out on its own</b>When the same message comes back, the approved reply is sent automatically, after a delay if you wish.</div>
+<div class="carte"><b>Alert words</b>"Help", "I fell", "it hurts"…: never an automatic reply, but a sound alarm to get you to react.</div>
+</div></section>
+<section><h2>Pro mode: while you are away</h2>
+<p>Holidays, sick leave, accident, meeting: an away message is sent by text to people who write to you, and to missed calls.</p>
+<ul><li><b>Who:</b> everyone, only your contacts, or a list of people; with exceptions.</li>
+<li><b>Templates:</b> "In a meeting, I only reply by text", "On holiday, please contact … on …"… save your own.</li>
+<li><b>When:</b> start and end dates, time slots, days of the week; only one reply per person per absence.</li>
+<li><b>Missed calls:</b> Google Play version = away text ready to send in one tap; direct version (downloadable from this site) = sent automatically.</li></ul></section>
+<section><h2>Always under control</h2><ul>
+<li>Anti-loop protection: never a reply to your own messages, at most 10 automatic replies per person per hour.</li>
+<li>Log of every reply and daily summary.</li>
+<li>Quick settings tile, lock code, backup to change phones.</li>
+<li>Everything stays on your phone: nothing is sent to a server.</li>
+<li>Available in French and English (FR / EN button in Settings).</li></ul></section>
+<section><h2>Plans</h2><table>
+<tr><th>Free</th><td>Family mode for 1 person. A short ad to start the auto-reply, one after stopping (stopping is always immediate).</td></tr>
+<tr><th>Premium</th><td>No ads, Family mode for 5 people.</td></tr>
+<tr><th>Pro</th><td>No ads, unlimited people and Pro mode (away message, missed calls, all contacts and unknown numbers).</td></tr>
+</table></section>
+</main><footer><div class="boutons">
+<a class="btn yt" href="https://www.youtube.com/@OzVitrine" target="_blank" rel="noopener"><svg width="20" height="14" viewBox="0 0 20 14"><rect width="20" height="14" rx="4" fill="#fff"/><path d="M8 3.5v7l6-3.5z" fill="#e62117"/></svg> Oz Vitrine YouTube channel</a>
+<a class="btn toutes" href="https://ozvitrine.github.io/">All Oz-Vitrine apps</a></div>
+<p>© 2026 Oz-Vitrine — Contact : <a href="mailto:ozvitrine+repondeursms@gmail.com">ozvitrine+repondeursms@gmail.com</a></p></footer></body></html>
